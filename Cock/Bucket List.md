@@ -1,0 +1,108 @@
+In die Klasse die Essen kochen
+![[Drawing 2026-09-09 09.26.26.excalidraw]]
+![[Drawing 2026-09-09 09.27.08.excalidraw]]
+<span style="display:inline-block; transform:rotate(180deg);">Learn to cook an impressive meal</span>
+Supercell swimming/hangar/sauna
+Master Irelia
+Learn to jungle track
+Learn to speak Deutsch
+Supercell Banyan
+
+
+Because she wasnt wearing her ftiness tracker, alisa didnt know how much her heart rate had increased
+
+If alisa had been wearing her fitness tracker, she would've known her heart rate had increased
+
+drones arent allowed in public places, so we cant use one to film tomorrow football match
+
+If drones were allowed in public spaces, we would use one to film tomorrows football match
+
+isla forgot to charge her phone before she went out, so she wasn't able to call her friend.
+
+if isla hadn't forgotten to charge her phone before she went out, she would've been able to call her friend
+
+my parents bought a lot of CDs when they were young, because music streaming wasn't available
+
+my parents wouldn't had to buy a lot of CDs when they were young, if music streaming was available
+
+
+Items that i consider game changers for civilization
+	Wheel
+	Fire
+	animal husbandry
+	Trade (currency)
+	Language
+	mathematics
+	engines
+	computers
+	printing
+	medication
+	world wide web
+	steam
+
+oil
+fire
+trade
+wheel
+engine
+electricity
+computers
+agriculture
+communication
+world wide web
+
+fire
+trade
+wheel
+internet
+electricity
+computers
+agriculture
+communication
+
+art
+fire
+trade
+wheel
+electricity
+agriculture
+mathematics
+communication
+
+fire
+trade
+agriculture
+mathematics
+communication
+simple machines
+
+
+
+126.1.
+
+$$\begin{array}{c|c}
+\text{Technology and Computers} & \text{Energy and environment} \\
+\hline
+\text{click on an icon, hardware, network} & \text{biodegradable, climate change} \\
+\text{software, wireless mouse} & \text{hydroelectric power, recycling waste, wind turbine}
+\end{array}$$
+126.2.
+1. hydroelectric power
+2. wireless mouse
+3. click on an icon
+4. climate change
+5. biodegradable
+6. software
+126.5.
+7. alternative energy
+8. global warming
+9. consumption
+10. deforestation
+11. natural resources
+12. landfill site
+13. raw materials
+14. carbon footprint
+126.6.
+	zero emissions = 0 emisi
+	carbon capture = zachytavani oxidu uhliciteho
+	conservationist $\neq$ ochrance prirody

@@ -1,0 +1,4 @@
+katove
+carodejove
+krimalnici
+zidi

@@ -1,0 +1,13 @@
+# Obsidian workspace/layout state (machine-specific, changes constantly)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian trash
+.trash/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Obsidian cache
+.obsidian/cache/
