@@ -11,3 +11,6 @@ Thumbs.db
 
 # Obsidian cache
 .obsidian/cache/
+
+# Claudian app state (settings + chat session metadata/history)
+.claudian/
