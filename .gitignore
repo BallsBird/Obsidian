@@ -14,3 +14,15 @@ Thumbs.db
 
 # Claudian app state (settings + chat session metadata/history)
 .claudian/
+
+# Secrets / credentials (never commit these)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*credentials*
+*secret*
