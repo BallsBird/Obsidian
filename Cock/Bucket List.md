@@ -106,3 +106,15 @@ $$\begin{array}{c|c}
 	zero emissions = 0 emisi
 	carbon capture = zachytavani oxidu uhliciteho
 	conservationist $\neq$ ochrance prirody
+
+summarize
+sign posting expressions
+5-60min
+a-value
+good english
+vocab
+grammar
+be an expert
+definitely ask questions
+eye contant
+body language
