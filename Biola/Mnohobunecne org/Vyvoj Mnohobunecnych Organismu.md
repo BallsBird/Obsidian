@@ -11,7 +11,7 @@ zarodecny vyvoj (embryogeneze)
 		Gastrulace
 			*cast bunek se vchlipi dovnitr do te dutiny*
 			Gastrulace (utvar)
-				![[gastrulace]]
+				![[Gastrulace]]
 				*to zlute uvnitr je vnitrni zarodecni list* (endoderm)
 				proces
 					Zygota (ryhovani) -> stadium osmi blastomer (ryhovani) -> blastula (duta koule) -> gastrulace -> gastrula (blastocoel, endoderm, ektoderm, blastoporus)

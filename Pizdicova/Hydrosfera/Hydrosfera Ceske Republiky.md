@@ -52,7 +52,7 @@ system moravy
 					jevisovka (jihlava)
 					svratka (svitava)
 
-![[reky]]
+![[Reky]]
 1.
 2. Odra
 

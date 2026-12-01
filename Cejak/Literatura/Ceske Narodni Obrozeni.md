@@ -14,4 +14,4 @@ Hlavni ale NO
 
 ohlasova poezie - napodobuje jenom slovesnost a vyuziva jeji postupy
 
-![[Ceske narodni obrozeni 2026-11-25 10.31.27.excalidraw]]
+![[Ceske Narodni Obrozeni 2026-11-25 10.31.27.excalidraw]]

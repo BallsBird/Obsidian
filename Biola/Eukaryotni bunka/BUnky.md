@@ -47,7 +47,7 @@ Amitoza
 	nemusi byt zabezpeceno rovnomerne rozdeleni genetickeho materialu
 	vyskytuje se u nekterych specializovanych bunek (pr. jaterni bunky pri regeneraci bunky nadorove ....) a nekterych prvoku
 
-![[amikoza]]
+![[Amikoza]]
 
 4 faze
 	profaze

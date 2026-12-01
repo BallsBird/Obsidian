@@ -32,8 +32,8 @@ znaky
 		zahavci casto tvori kolonie - napriklad korali
 		u zahavcu se vyskytuje rozptyleny (difuzni) typ nervove soustavy = site vlaken tesne pod pokozkou
 
-![[zahavec]]
+![[Zahavec]]
 
-![[zivotni cyklus]]
+![[Zivotni Cyklus]]
 strobilace (odskrcovani efyru (talirku))
 

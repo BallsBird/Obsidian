@@ -10,5 +10,5 @@ Mame cislo $b$ a chceme najit $a \in \mathcal{D}$*f* takove, ze $f(a) = b$
 	najdeme b$b$ na ose $y$
 	jdeme doleva nebo doprava k G*f*
 	k G*f* jdemenahoru neob odlu na ose $x$, kde vycteme a
-	![[graf2]]
+	![[Graf2]]
 

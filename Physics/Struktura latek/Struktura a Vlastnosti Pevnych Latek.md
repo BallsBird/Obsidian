@@ -69,10 +69,10 @@ krystalova mriz
 
 poruchy krystalove mrizky
 	intertielarni atom
-		![[Struktura a vlastnosti pevnych latek 2026-10-20 09.32.27.excalidraw]]
+		![[Struktura a Vlastnosti Pevnych Latek 2026-10-20 09.32.27.excalidraw]]
 		vakance - atom chybi
 	primes
-		![[Struktura a vlastnosti pevnych latek 2026-10-20 09.34.48.excalidraw]]
+		![[Struktura a Vlastnosti Pevnych Latek 2026-10-20 09.34.48.excalidraw]]
 		jiny atom misto puvodniho
 		zmena vlastnosti (polovodice, ocel, bronz)
 	dislokace

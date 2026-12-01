@@ -40,9 +40,9 @@ M = 0,00352
 $Mu=0,001kg$
 $v_{kr}=\sqrt{\frac{3RT}{M}}$
 
-![[graf8]]
+![[Graf8]]
 $$v=\frac{\omega d}{\varphi}$$
-![[lambertuv pokuv]]
+![[Lambertuv Pokuv]]
 
 
 T = ?

@@ -78,7 +78,7 @@ Rousko - hymenium je vytrusoroda vrstva
 	Rourkate - hrib pravy
 	Lupenite - pecarka polni
 	Hrotnate - losak jeleni
-	![[vytrusove rousko]]
+	![[Vytrusove Rousko]]
 **Rourkate rousko - hribovite houby**
 Rousko ulozeno v rourkach na spodu klobouku
 Nekteri zastupci patri mezi jedle houby

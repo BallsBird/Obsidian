@@ -25,7 +25,7 @@ zlativky
 
 rozsivky
 	uplatnuji se pri ... (tezbe) hornin
-	![[Excalidraw/chromista]]
+	![[Excalidraw/Chromista]]
 	rozmnozovani nepohlavni
 		pohlavne -konjugace - dve rozsivky se k sobe priblizi, kazda bunka se rozdeli na 2 gamety jednu si meni $\rightarrow$ vznik 2 zygot rostou az dosanou normalni velikost
 	zastupci

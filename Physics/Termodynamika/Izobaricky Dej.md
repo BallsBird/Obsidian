@@ -12,5 +12,5 @@ $$253,15\cdot 1,5=380K$$
 
 
 Izobara
-	![[izobara]]
+	![[Izobara]]
 

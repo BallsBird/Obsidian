@@ -4,7 +4,7 @@ $x$ (poasonova konstanta)
 $x={c_p\over c_v}$
 ${TV^{x-1}}=$ konstanta
 
-![[adia]]
+![[Adia]]
 
 $P_1=10^5Pa$
 $T_1=293,15K$

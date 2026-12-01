@@ -45,7 +45,7 @@ zelezne hory
 	kankovy hory
 
 
-![[Narodni parky CR 2026-10-12 11.34.25.excalidraw]]
+![[Narodni Parky CR 2026-10-12 11.34.25.excalidraw]]
 
 
 Horske podhorske lesy

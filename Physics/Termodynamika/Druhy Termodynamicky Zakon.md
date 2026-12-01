@@ -1,4 +1,4 @@
-![[tepelny stroj]]
+![[Tepelny Stroj]]
 
 $Q_1=W+Q_2$
 pokud

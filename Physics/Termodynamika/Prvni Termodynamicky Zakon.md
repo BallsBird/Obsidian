@@ -2,7 +2,7 @@ $\Delta U=Q+W$
 U - Zmena vnitrni energie
 Q - Teplo
 W - Prace
-![[zakon1]]
+![[Zakon1]]
 $Q =0 \rightarrow \Delta U=W$ adiabaticky dej 
 $W=0 \rightarrow \Delta U=Q$ Rochoricky dej
 
@@ -20,7 +20,7 @@ Plynne
 Izotermicky dej
 $pV = konstantni$
 
-![[izoterma]]
+![[Izoterma]]
 $V_1=30l$
 $P_1=10MPa$
 $P_2=1,01\cdot 10^5 Pa$
