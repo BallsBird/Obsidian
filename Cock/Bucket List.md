@@ -110,11 +110,18 @@ $$\begin{array}{c|c}
 summarize
 sign posting expressions
 5-60min
-a-value
 good english
 vocab
 grammar
 be an expert
 definitely ask questions
-eye contant
 body language
+talking, not reading
+
+(the game is payed)
+(so many likes)
+(when you relieve you go down)
+(freezed)
+(more harder)
+(most hardest)
+(cool music **at** the background)
