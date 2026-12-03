@@ -125,4 +125,19 @@ Chemicke vlastnosti
 	$Cl_{2}+2Na\to 2NaCl$
 	$Cl_{2}+H_{2}\to 2HCl$ 
 	$3Br_{2}+2Fe\to 2FeBr_{3}$
-	$Al+I_{2}\to$ 
+	$2Al+3I_{2}\to 2AlI_{3}$ 
+	$Ca+Br_{2}\to CaBr_{2}$ 
+	$Cl_{2}+NaOH\to NaCl+NaClO+H_{2}O$ 
+	$NaClO\to NaCl+O$
+	$3Br_{2}+6NaOH\to 5NaBr+NaBrO_{3}+3H_{2}O$ 
+	$I_{2}+2Na^{+}Br^{-}\rightleftharpoons 2Na^{+}I^{-}+Br_{2}$ 
+	$I_{2}+2NaClO_{3}\leftrightharpoons 2NaIO_{3}+Cl_{2}$ 
+	$HF$ 
+	$HCl$ 
+	$HBr$ 
+	$HI$ 
+	$HF+SiO_{2}\to SiF_{4}+2H_{2}O$
+	$2HBr+Mg(OH)_{2}\to MgBr_{2}+H_{2}O$ 
+	$16HCl+2KMnO_{4}\to 5Cl_{2}+2MnCl_{2}+2KCl+8H_{2}O$ 
+
+Anestezie
