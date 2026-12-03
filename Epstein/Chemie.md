@@ -109,4 +109,20 @@ Oxidy
 		s kys. reaguje jako zasada
 		$Al_{2}O_{3}+HCl\to AlCl_{3}+H_{2}O$ 
 		$Al_{2}O_{3}+NaOH\to NaAl_{2}O_{3}+H_{2}O$ 
-		
+
+Halogeny
+$x_{2}$ 
+$F,\ Cl,\ Br,\ I,\ At$ 
+
+$$\Large _{35}Br^{-1}\ \underbrace{ [_{18}Ar^{-1}]4s^{2}3d^{10}4p^{6} }_{ Kr }$$
+$CaF_{2}^{-1}$ 
+$NaCl^{-1}\ \text{HALIT}$ 
+$\begin{array}{cc}F_{2}\ - & g \\  Cl_{2}\ - & g \\  Br_{2}\ - & l \\  I_{2}\ - & s\end{array}$ 
+
+Chemicke vlastnosti
+	$Cl_{2}+H_{2}O\to HCl+HClO$ 
+	$HClO\to HCl+O$ 
+	$Cl_{2}+2Na\to 2NaCl$
+	$Cl_{2}+H_{2}\to 2HCl$ 
+	$3Br_{2}+2Fe\to 2FeBr_{3}$
+	$Al+I_{2}\to$ 
