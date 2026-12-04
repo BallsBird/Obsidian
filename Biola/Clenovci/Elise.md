@@ -14,10 +14,38 @@ pro samice jsou samci k sezrani
 	signal: samec se priblizuje a vysila namluvni signaly
 	riziko: kazdy dalsi pohyb muze prilakat utok samice
 	vysledek: samice ziska ziviny a muze ovlivnit, ktery samece zplodi potomstvo
+zastupci
+	cerna vdova
+		snovacka jedovata
+		silny jed
+		vyrazne zbrveni
+		samice byvaji mnohem vetsi nez samci
+		typicka kulovita sit
+		vyrazna cervena kresba se nachazi na spodni strane zadecku
+	krizak obecny
+		kruhova sit a vyrazny kriz na zadecku
+	skakavka
+		vyborny zrak a lov skokem bez klasicke lapaci site
+	slidak
+		aktivni lovec, ktery casto beha po zemi
+	sklipkan
+		velky chlupaty pavouk lovici ze zalohy
+sekac neni pavouk
 
+asi 34000 druhu (u nas 700)
+hlavohrud se zadeckem sopjena stopkou
+parove snovaci bradavky - tkani pavucin (instinktivni chovani)
+tvori kokon (ochrana vajicek)
+kanibalismus
 
+zastupci
+	krizka obecny
+	pokoutnik domaci
+	beznici
+	skakavky
+	vodouch stribrity
+	lidak tatarsky
+	sklipkani
+	snovacky
 
-
-
-
-jak jdou ze stromu na strom
+![[Pasted image 20261204110705.png]]![[Elise 2026-12-04 11.07.43.excalidraw]]
