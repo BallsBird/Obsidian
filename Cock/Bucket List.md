@@ -125,3 +125,18 @@ talking, not reading
 (more harder)
 (most hardest)
 (cool music **at** the background)
+
+like how you correct yourself
+doesnt look at us - looks at the screen
+shut up
+so many hmmm noises
+"the family have"
+"different". should use more synonyms
+so many filler words
+conscientiousness
+abnormalies nigga
+niggered
+je.w
+je.wing around
+niggardliousnessliestlieslinessiestly
+niggardly
