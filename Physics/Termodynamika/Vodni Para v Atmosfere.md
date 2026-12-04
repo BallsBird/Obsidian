@@ -24,6 +24,6 @@ $$\Large m=200g$$
 $$\Large Q=50KJ$$
 kolik ledu
 $$\Large 45,8KJ$$
-$$\Large Q_{celkove}=Q_{1}-ml$$ 
+$$\Large Q_{celkove}=Q_{1}-ml$$ $$\Large m_{roztopene}=\frac{Q-Q_{1}}{334}\approx0,137$$ 
 kolik vody
-$$\Large 33,3KJ$$ 
+$$\Large 33,3KJ$$ $$\Large 0,0996KJ$$ 
