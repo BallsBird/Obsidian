@@ -27,6 +27,12 @@ Deviace
 
 Normalni, nebo deviantni? Zalezi na...
 	miste
+		plavky na koupalisti x v kavarne
 	case
+		koureni v restauraci drive x dnes
 	kulture
-	mire to
+		jidlo rukama, pozdrav polibkem
+	mire tolerance
+		co snese rodina, skola, parta
+
+bobri banda
