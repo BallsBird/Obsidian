@@ -15,3 +15,18 @@ Prostredky
 	politicka strana
 
 Norma
+
+Konformita
+	prizpusobeni se normam a ocekavani skupiny
+Deviace
+	odchylka od normy - muze byt negativni ale i pozitivni (hrdinstvi, genius)
+	prirozena
+		bezna odchylka, kterou spolernost snese: moda hudba, humor nebo styl jine generace
+	socialne patologicky jev
+		napr. pronasledovani (stalking), sikana, zavislosti, kriminalita
+
+Normalni, nebo deviantni? Zalezi na...
+	miste
+	case
+	kulture
+	mire to
