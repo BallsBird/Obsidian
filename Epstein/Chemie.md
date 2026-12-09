@@ -141,3 +141,7 @@ Chemicke vlastnosti
 	$16HCl+2KMnO_{4}\to 5Cl_{2}+2MnCl_{2}+2KCl+8H_{2}O$ 
 
 Anestezie
+
+$$\Large Cl_{2}(g)\underbrace{ \to }_{ H_{2}O } Cl_{2}(aq)$$ $$\Large Cl_{2}(aq)+H_{2}O\rightleftharpoons HCl+HClO$$ $$\Large HClO\to HCl+O$$ 
+
+$$\Large ClO_{3}^{-1}+Br^{-1}\to Cl^{-1}+BrO_{3}^{-1}$$ $$\Large Cl+Ca(OH)_{2}\to CaCl+H_{2}O$$ 
