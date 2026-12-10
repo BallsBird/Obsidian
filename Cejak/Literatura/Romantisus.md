@@ -54,3 +54,7 @@ d'artagnan
 
 kdy: stredovek, uprostred noci
 kde: temne lesy, zriceniny, dalsi tajemna mista
+
+George Gordon Byron
+
+![[Pasted image 20261210121404.png]]
