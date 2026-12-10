@@ -1,7 +1,7 @@
 ![[Pasted image 20261209134555.png|787]]
 
 **1. O jaké město šlo v křížových výpravách? Proč?**
-Šlo především o Jeruzalém, protože je to svaté město křesťanů. Nachází se zde Boží hrob a další důležitá křesťanská místa. Džihád
+Šlo především o Jeruzalém, protože je to svaté město křesťanů. Nachází se zde Boží hrob a další důležitá křesťanská místa.
 
 **2. Kdo vyhlašoval křížové výpravy? Vypiš další důležitá jména.**
 Křížové výpravy vyhlašoval papež Urban II. Důležitými osobnostmi byli například Godefroy z Bouillonu, Saladin, Renaud de Chattilon, Balian
