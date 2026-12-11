@@ -140,3 +140,26 @@ je.w
 je.wing around
 niggardliousnessliestlieslinessiestly
 niggardly
+
+
+signposting
+	yes
+timing
+	good
+expertise
+	yeah
+body language
+	confident body language, lots of movement
+	doesnt look at us, only to mrs. cock 
+english
+	lots of hesitating sounds
+	eternal **snows**
+	more closer
+	lots of **so**
+	glaciers sometime **grows**
+	where was the glacier at that year
+	lots of **which**
+	flods, flod? (floods)
+	there is **a** less snow
+	there **were** just one open
+	
